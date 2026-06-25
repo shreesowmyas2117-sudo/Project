@@ -1,0 +1,6 @@
+{
+  "name": "HR Analytics Portfolio Workspace",
+  "description": "An interactive HR Data Analyst workspace containing synthetic employee data generation, 5 core department & attrition analyses, key insights, HR recommendations, and dashboard suggestions suitable for a beginner analyst portfolio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
